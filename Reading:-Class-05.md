@@ -1,0 +1,1 @@
+There are a lot of remote tech support options including Team Viewer, Windows Remote Assistance, and Chrome Remote Desktop. Depending on time and accuracy that you are assisting will help you determine which support software to use. The type of access you have to another computer will also influence this decision.

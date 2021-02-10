@@ -1,0 +1,1 @@
+Malware can infect your computer and slow it down and cause other unwanted and annoying issues. It can be removed by following these steps: 1)Enter Safe Mode 2) Delete Temporary Files 3) Download Malware Scanners 4) Run a Scan With Malwarebytes 5) Fix your web browser 6) Recouer your files if Windows is corrupt 7) Keep your PC clean.

@@ -1,0 +1,1 @@
+RADIUS - Remote Authentication Dial In User Service: security control that limits access to resources, technically its a protocol, "freeRADIUS" is a product, can be used as open source NAC. 1/3 of internet users are authenticated with freeRADIUS. It can be used to create Captive Portals to limit who has access to the internet or other applications.

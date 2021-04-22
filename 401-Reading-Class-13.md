@@ -1,0 +1,1 @@
+The Security Information Event Management (SIEM) is the heart and brain of any Security Operations Center (SOC). SIEM makes the SOC more effective at securing your organization. Top security analysts — even those with the most advanced setups — can’t review the endless stream of data line by line to discover malicious activities, and that’s where SIEM can be a game changer.
